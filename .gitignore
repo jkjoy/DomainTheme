@@ -1,0 +1,8 @@
+.DS_Store
+/.idea/
+/.vscode/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+/*.zip
